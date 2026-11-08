@@ -3,6 +3,7 @@ layout: single
 ref: peperoncino-essiccare
 title: "Peperoncino calabrese: come essiccarlo e conservarlo"
 date: 2026-11-02
+permalink: /blog/guide/peperoncino-calabrese-essiccare-conservare/
 excerpt: "Tre modi semplici per conservare il peperoncino: essiccato intero, in polvere e in olio."
 seo_title: "Peperoncino calabrese: come essiccarlo e conservarlo"
 seo_description: "Come essiccare e conservare il peperoncino calabrese: essiccazione all'aria, polvere piccante e olio al peperoncino, con consigli pratici."

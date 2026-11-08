@@ -3,6 +3,7 @@ layout: single
 ref: cipolla-tropea
 title: "Tropea red onion: features and uses in the kitchen"
 date: 2026-11-02
+permalink: /en/blog/guides/cipolla-tropea-en/
 excerpt: "A sweet onion with PGI status: how to use it raw, in sweet-and-sour and preserved."
 seo_title: "Tropea red onion: features and uses in the kitchen"
 seo_description: "The Tropea red onion of Calabria PGI: features, sweet flavour and ideas to use it in the kitchen, raw, cooked or preserved."

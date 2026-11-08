@@ -1,123 +1,657 @@
 {
-  "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
-  "categorie": [
-    {
-      "nome": "Semi",
-      "id": "semi",
-      "icona": "🌶️",
-      "tr": {
-        "en": {
-          "nome": "Seeds"
-        }
-      }
-    },
-    {
-      "nome": "Secchi e conservati",
-      "id": "secchi",
-      "icona": "🌶️",
-      "tr": {
-        "en": {
-          "nome": "Dried and preserved"
-        }
-      }
-    },
-    {
-      "nome": "Freschi",
-      "id": "freschi",
-      "icona": "🌶️",
-      "tr": {
-        "en": {
-          "nome": "Fresh"
-        }
-      }
-    },
-    {
-      "nome": "Libri e guide",
-      "id": "libri",
-      "icona": "🌶️",
-      "tr": {
-        "en": {
-          "nome": "Books and guides"
-        }
-      }
+ "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
+ "categorie": [
+  {
+   "nome": "Peperoncini",
+   "id": "peperoncini",
+   "icona": "🌶️",
+   "tr": {
+    "en": {
+     "nome": "Chili peppers"
     }
-  ],
-  "prodotti": [
-    {
-      "tipo": "fisico",
-      "id": "semi-1",
-      "nome": "Semi (da definire)",
-      "categoria": "semi",
-      "prezzo_centesimi": 0,
-      "descrizione": "Bustina di semi da coltivare. Scheda da completare.",
-      "descrizione_completa": "Bustina di semi da coltivare. Scheda da completare.",
-      "immagine": "",
-      "icona": "🌶️",
-      "visibile": false,
-      "tr": {
-        "en": {
-          "nome": "Seeds (to be defined)",
-          "descrizione": "Packet of seeds to grow. Listing to be completed.",
-          "descrizione_completa": "Packet of seeds to grow. Listing to be completed."
-        }
-      }
-    },
-    {
-      "tipo": "fisico",
-      "id": "secchi-1",
-      "nome": "Prodotto secco o conservato (da definire)",
-      "categoria": "secchi",
-      "prezzo_centesimi": 0,
-      "descrizione": "Prodotto secco o conservato. Scheda da completare.",
-      "descrizione_completa": "Prodotto secco o conservato. Scheda da completare.",
-      "immagine": "",
-      "icona": "🌶️",
-      "visibile": false,
-      "tr": {
-        "en": {
-          "nome": "Dried or preserved product (to be defined)",
-          "descrizione": "Dried or preserved product. Listing to be completed.",
-          "descrizione_completa": "Dried or preserved product. Listing to be completed."
-        }
-      }
-    },
-    {
-      "tipo": "fisico",
-      "id": "freschi-1",
-      "nome": "Prodotto fresco di stagione (da definire)",
-      "categoria": "freschi",
-      "prezzo_centesimi": 0,
-      "descrizione": "Prodotto fresco, in base a raccolto e disponibilità. Scheda da completare.",
-      "descrizione_completa": "Prodotto fresco, in base a raccolto e disponibilità. Scheda da completare.",
-      "immagine": "",
-      "icona": "🌶️",
-      "visibile": false,
-      "tr": {
-        "en": {
-          "nome": "Fresh seasonal product (to be defined)",
-          "descrizione": "Fresh product, depending on harvest and availability. Listing to be completed.",
-          "descrizione_completa": "Fresh product, depending on harvest and availability. Listing to be completed."
-        }
-      }
-    },
-    {
-      "tipo": "digitale",
-      "id": "guida-1",
-      "nome": "Guida digitale (da definire)",
-      "categoria": "libri",
-      "prezzo_centesimi": 0,
-      "descrizione": "Guida in formato digitale. Scheda da completare quando il file è pronto.",
-      "descrizione_completa": "Guida in formato digitale. Scheda da completare quando il file è pronto.",
-      "immagine": "",
-      "icona": "🌶️",
-      "visibile": false,
-      "tr": {
-        "en": {
-          "nome": "Digital guide (to be defined)",
-          "descrizione": "Guide in digital format. Listing to be completed when the file is ready.",
-          "descrizione_completa": "Guide in digital format. Listing to be completed when the file is ready."
-        }
-      }
+   }
+  },
+  {
+   "nome": "'Nduja e salumi piccanti",
+   "id": "nduja",
+   "icona": "🥓",
+   "tr": {
+    "en": {
+     "nome": "'Nduja and spicy cured meats"
     }
-  ]
+   }
+  },
+  {
+   "nome": "Conserve piccanti",
+   "id": "conserve",
+   "icona": "🫙",
+   "tr": {
+    "en": {
+     "nome": "Spicy preserves"
+    }
+   }
+  },
+  {
+   "nome": "Creme, sughi e salse",
+   "id": "creme",
+   "icona": "🥣",
+   "tr": {
+    "en": {
+     "nome": "Creams, sauces and hot sauces"
+    }
+   }
+  },
+  {
+   "nome": "Liquori e miele",
+   "id": "liquori",
+   "icona": "🍯",
+   "tr": {
+    "en": {
+     "nome": "Liqueurs and honey"
+    }
+   }
+  },
+  {
+   "nome": "Semi, piante e orto",
+   "id": "semi",
+   "icona": "🌱",
+   "tr": {
+    "en": {
+     "nome": "Seeds, plants and garden"
+    }
+   }
+  },
+  {
+   "nome": "Libri e guide",
+   "id": "libri",
+   "icona": "📘",
+   "tr": {
+    "en": {
+     "nome": "Books and guides"
+    }
+   }
+  },
+  {
+   "nome": "Box regalo",
+   "id": "box",
+   "icona": "🎁",
+   "tr": {
+    "en": {
+     "nome": "Gift boxes"
+    }
+   }
+  }
+ ],
+ "prodotti": [
+  {
+   "tipo": "fisico",
+   "id": "peperoncino-fresco-500",
+   "nome": "Peperoncino calabrese fresco - 500 g",
+   "categoria": "peperoncini",
+   "prezzo_centesimi": 990,
+   "descrizione": "Peperoncini freschi di stagione, spediti in confezione ventilata.",
+   "descrizione_completa": "Peperoncini freschi di stagione, spediti in confezione ventilata.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Fresh Calabrian chili - 500 g",
+     "descrizione": "Fresh seasonal chilies, shipped in ventilated packaging.",
+     "descrizione_completa": "Fresh seasonal chilies, shipped in ventilated packaging."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "peperoncino-secco-100",
+   "nome": "Peperoncino calabrese secco intero - 100 g",
+   "categoria": "peperoncini",
+   "prezzo_centesimi": 590,
+   "descrizione": "Peperoncini essiccati interi per sughi, oli e arrosti.",
+   "descrizione_completa": "Peperoncini essiccati interi per sughi, oli e arrosti.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Whole dried Calabrian chili - 100 g",
+     "descrizione": "Whole dried chilies for sauces, oils and roasts.",
+     "descrizione_completa": "Whole dried chilies for sauces, oils and roasts."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "peperoncino-fiocchi-80",
+   "nome": "Peperoncino in fiocchi - 80 g",
+   "categoria": "peperoncini",
+   "prezzo_centesimi": 490,
+   "descrizione": "Fiocchi di peperoncino da spolverare su pizza, pasta e carni.",
+   "descrizione_completa": "Fiocchi di peperoncino da spolverare su pizza, pasta e carni.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Chili flakes - 80 g",
+     "descrizione": "Chili flakes to sprinkle on pizza, pasta and meat.",
+     "descrizione_completa": "Chili flakes to sprinkle on pizza, pasta and meat."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "peperoncino-polvere-80",
+   "nome": "Peperoncino in polvere - 80 g",
+   "categoria": "peperoncini",
+   "prezzo_centesimi": 490,
+   "descrizione": "Polvere di peperoncino calabrese, piccante e aromatica.",
+   "descrizione_completa": "Polvere di peperoncino calabrese, piccante e aromatica.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Ground chili - 80 g",
+     "descrizione": "Ground Calabrian chili, hot and aromatic.",
+     "descrizione_completa": "Ground Calabrian chili, hot and aromatic."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "peperoncino-ghirlanda",
+   "nome": "Treccia di peperoncini essiccati",
+   "categoria": "peperoncini",
+   "prezzo_centesimi": 1290,
+   "descrizione": "Treccia decorativa di peperoncini, utile anche in cucina.",
+   "descrizione_completa": "Treccia decorativa di peperoncini, utile anche in cucina.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Braid of dried chilies",
+     "descrizione": "A decorative braid of chilies, also useful in the kitchen.",
+     "descrizione_completa": "A decorative braid of chilies, also useful in the kitchen."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "nduja-200",
+   "nome": "'Nduja di Spilinga - 200 g",
+   "categoria": "nduja",
+   "prezzo_centesimi": 990,
+   "descrizione": "Salume spalmabile piccante, da usare su pane, pasta e pizza.",
+   "descrizione_completa": "Salume spalmabile piccante, da usare su pane, pasta e pizza.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Spilinga 'nduja - 200 g",
+     "descrizione": "Spicy spreadable cured meat for bread, pasta and pizza.",
+     "descrizione_completa": "Spicy spreadable cured meat for bread, pasta and pizza."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "nduja-500",
+   "nome": "'Nduja - 500 g",
+   "categoria": "nduja",
+   "prezzo_centesimi": 2190,
+   "descrizione": "Formato grande di 'nduja per la cucina e per il regalo.",
+   "descrizione_completa": "Formato grande di 'nduja per la cucina e per il regalo.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "'Nduja - 500 g",
+     "descrizione": "A large pack of 'nduja for cooking and gifting.",
+     "descrizione_completa": "A large pack of 'nduja for cooking and gifting."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "soppressata-400",
+   "nome": "Soppressata piccante calabrese - 400 g",
+   "categoria": "nduja",
+   "prezzo_centesimi": 1390,
+   "descrizione": "Soppressata stagionata con peperoncino, tagliata a fette o intera.",
+   "descrizione_completa": "Soppressata stagionata con peperoncino, tagliata a fette o intera.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Spicy Calabrian soppressata - 400 g",
+     "descrizione": "Aged soppressata with chili, sliced or whole.",
+     "descrizione_completa": "Aged soppressata with chili, sliced or whole."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "salsiccia-piccante-400",
+   "nome": "Salsiccia piccante calabrese - 400 g",
+   "categoria": "nduja",
+   "prezzo_centesimi": 1190,
+   "descrizione": "Salsiccia stagionata piccante, da gustare cruda o cotta.",
+   "descrizione_completa": "Salsiccia stagionata piccante, da gustare cruda o cotta.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Spicy Calabrian sausage - 400 g",
+     "descrizione": "Spicy cured sausage, to enjoy raw or cooked.",
+     "descrizione_completa": "Spicy cured sausage, to enjoy raw or cooked."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "peperoncini-ripieni-280",
+   "nome": "Peperoncini ripieni - 280 g",
+   "categoria": "conserve",
+   "prezzo_centesimi": 790,
+   "descrizione": "Peperoncini ripieni sott'olio, antipasto tipico calabrese.",
+   "descrizione_completa": "Peperoncini ripieni sott'olio, antipasto tipico calabrese.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Stuffed chilies - 280 g",
+     "descrizione": "Stuffed chilies in oil, a classic Calabrian appetizer.",
+     "descrizione_completa": "Stuffed chilies in oil, a classic Calabrian appetizer."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "sottolio-piccante-280",
+   "nome": "Peperoncini sott'olio - 280 g",
+   "categoria": "conserve",
+   "prezzo_centesimi": 690,
+   "descrizione": "Peperoncini a rondelle in olio, da usare su pane e pizza.",
+   "descrizione_completa": "Peperoncini a rondelle in olio, da usare su pane e pizza.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Chilies in oil - 280 g",
+     "descrizione": "Sliced chilies in oil, for bread and pizza.",
+     "descrizione_completa": "Sliced chilies in oil, for bread and pizza."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "cipolla-tropea-sottolio-280",
+   "nome": "Cipolla rossa di Tropea sott'olio - 280 g",
+   "categoria": "conserve",
+   "prezzo_centesimi": 790,
+   "descrizione": "Cipolla rossa di Tropea in olio, da servire con i salumi.",
+   "descrizione_completa": "Cipolla rossa di Tropea in olio, da servire con i salumi.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Tropea red onion in oil - 280 g",
+     "descrizione": "Tropea red onion in oil, to serve with cured meats.",
+     "descrizione_completa": "Tropea red onion in oil, to serve with cured meats."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "melanzane-piccanti-280",
+   "nome": "Melanzane piccanti sott'olio - 280 g",
+   "categoria": "conserve",
+   "prezzo_centesimi": 750,
+   "descrizione": "Melanzane sott'olio con peperoncino, da antipasto.",
+   "descrizione_completa": "Melanzane sott'olio con peperoncino, da antipasto.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Spicy aubergines in oil - 280 g",
+     "descrizione": "Aubergines in oil with chili, for appetizers.",
+     "descrizione_completa": "Aubergines in oil with chili, for appetizers."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "crema-peperoncino-190",
+   "nome": "Crema di peperoncino - 190 g",
+   "categoria": "creme",
+   "prezzo_centesimi": 690,
+   "descrizione": "Crema piccante per crostini, pasta e secondi.",
+   "descrizione_completa": "Crema piccante per crostini, pasta e secondi.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Chili cream - 190 g",
+     "descrizione": "Hot cream for crostini, pasta and main courses.",
+     "descrizione_completa": "Hot cream for crostini, pasta and main courses."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "confettura-cipolla-tropea-220",
+   "nome": "Confettura di cipolla di Tropea - 220 g",
+   "categoria": "creme",
+   "prezzo_centesimi": 650,
+   "descrizione": "Confettura dolce di cipolla rossa, da formaggi e carni.",
+   "descrizione_completa": "Confettura dolce di cipolla rossa, da formaggi e carni.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Tropea onion jam - 220 g",
+     "descrizione": "Sweet red onion jam, for cheeses and meats.",
+     "descrizione_completa": "Sweet red onion jam, for cheeses and meats."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "salsa-piccante-100",
+   "nome": "Salsa piccante calabrese - 100 ml",
+   "categoria": "creme",
+   "prezzo_centesimi": 590,
+   "descrizione": "Salsa di peperoncino da tavola, da usare a gocce.",
+   "descrizione_completa": "Salsa di peperoncino da tavola, da usare a gocce.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Calabrian hot sauce - 100 ml",
+     "descrizione": "Table chili sauce, to use by the drop.",
+     "descrizione_completa": "Table chili sauce, to use by the drop."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "sugo-arrabbiata-300",
+   "nome": "Sugo all'arrabbiata calabrese - 300 g",
+   "categoria": "creme",
+   "prezzo_centesimi": 590,
+   "descrizione": "Sugo di pomodoro e peperoncino pronto per la pasta.",
+   "descrizione_completa": "Sugo di pomodoro e peperoncino pronto per la pasta.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Calabrian arrabbiata sauce - 300 g",
+     "descrizione": "Tomato and chili sauce ready for pasta.",
+     "descrizione_completa": "Tomato and chili sauce ready for pasta."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "liquore-peperoncino-50cl",
+   "nome": "Liquore al peperoncino - 50 cl",
+   "categoria": "liquori",
+   "prezzo_centesimi": 1590,
+   "descrizione": "Liquore dolce e piccante, da fine pasto o nei cocktail.",
+   "descrizione_completa": "Liquore dolce e piccante, da fine pasto o nei cocktail.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Chili liqueur - 50 cl",
+     "descrizione": "Sweet and hot liqueur, for after dinner or cocktails.",
+     "descrizione_completa": "Sweet and hot liqueur, for after dinner or cocktails."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "miele-piccante-250",
+   "nome": "Miele al peperoncino - 250 g",
+   "categoria": "liquori",
+   "prezzo_centesimi": 790,
+   "descrizione": "Miele con peperoncino, ottimo su formaggi e pizza.",
+   "descrizione_completa": "Miele con peperoncino, ottimo su formaggi e pizza.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Chili honey - 250 g",
+     "descrizione": "Honey with chili, great on cheese and pizza.",
+     "descrizione_completa": "Honey with chili, great on cheese and pizza."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "amaro-calabrese-50cl",
+   "nome": "Amaro calabrese alle erbe - 50 cl",
+   "categoria": "liquori",
+   "prezzo_centesimi": 1490,
+   "descrizione": "Amaro alle erbe calabresi, servito freddo a fine pasto.",
+   "descrizione_completa": "Amaro alle erbe calabresi, servito freddo a fine pasto.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Calabrian herbal bitters - 50 cl",
+     "descrizione": "Calabrian herbal bitters, served cold after dinner.",
+     "descrizione_completa": "Calabrian herbal bitters, served cold after dinner."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "semi-peperoncino-bustina",
+   "nome": "Semi di peperoncino calabrese - bustina",
+   "categoria": "semi",
+   "prezzo_centesimi": 350,
+   "descrizione": "Bustina di semi con istruzioni di semina.",
+   "descrizione_completa": "Bustina di semi con istruzioni di semina.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Calabrian chili seeds - packet",
+     "descrizione": "A packet of seeds with sowing instructions.",
+     "descrizione_completa": "A packet of seeds with sowing instructions."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "semi-cipolla-tropea-bustina",
+   "nome": "Semi di cipolla rossa di Tropea - bustina",
+   "categoria": "semi",
+   "prezzo_centesimi": 350,
+   "descrizione": "Semi di cipolla rossa per l'orto, con guida alla semina.",
+   "descrizione_completa": "Semi di cipolla rossa per l'orto, con guida alla semina.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Tropea red onion seeds - packet",
+     "descrizione": "Red onion seeds for the garden, with sowing guide.",
+     "descrizione_completa": "Red onion seeds for the garden, with sowing guide."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "piantina-peperoncino",
+   "nome": "Piantina di peperoncino in vaso",
+   "categoria": "semi",
+   "prezzo_centesimi": 690,
+   "descrizione": "Piantina pronta da coltivare su balcone o in orto.",
+   "descrizione_completa": "Piantina pronta da coltivare su balcone o in orto.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Potted chili plant",
+     "descrizione": "A ready plant to grow on a balcony or in the garden.",
+     "descrizione_completa": "A ready plant to grow on a balcony or in the garden."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "kit-coltiva-peperoncino",
+   "nome": "Kit per coltivare il peperoncino",
+   "categoria": "semi",
+   "prezzo_centesimi": 1990,
+   "descrizione": "Semi, vaso, terriccio e guida per iniziare.",
+   "descrizione_completa": "Semi, vaso, terriccio e guida per iniziare.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Chili growing kit",
+     "descrizione": "Seeds, pot, soil and guide to get started.",
+     "descrizione_completa": "Seeds, pot, soil and guide to get started."
+    }
+   }
+  },
+  {
+   "tipo": "digitale",
+   "id": "guida-coltivazione-peperoncino",
+   "nome": "Guida alla coltivazione del peperoncino",
+   "categoria": "libri",
+   "prezzo_centesimi": 690,
+   "descrizione": "Guida digitale: semina, cura, raccolta e essiccazione.",
+   "descrizione_completa": "Guida digitale: semina, cura, raccolta e essiccazione.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Guide to growing chili peppers",
+     "descrizione": "Digital guide: sowing, care, harvest and drying.",
+     "descrizione_completa": "Digital guide: sowing, care, harvest and drying."
+    }
+   }
+  },
+  {
+   "tipo": "digitale",
+   "id": "ricettario-piccante",
+   "nome": "Ricettario piccante calabrese",
+   "categoria": "libri",
+   "prezzo_centesimi": 690,
+   "descrizione": "Ricettario digitale con ricette semplici al peperoncino e alla 'nduja.",
+   "descrizione_completa": "Ricettario digitale con ricette semplici al peperoncino e alla 'nduja.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Calabrian spicy recipe book",
+     "descrizione": "Digital recipe book with simple chili and 'nduja recipes.",
+     "descrizione_completa": "Digital recipe book with simple chili and 'nduja recipes."
+    }
+   }
+  },
+  {
+   "tipo": "digitale",
+   "id": "guida-conserve-piccanti",
+   "nome": "Guida alle conserve piccanti",
+   "categoria": "libri",
+   "prezzo_centesimi": 590,
+   "descrizione": "Guida digitale per fare in casa sott'oli e creme di peperoncino.",
+   "descrizione_completa": "Guida digitale per fare in casa sott'oli e creme di peperoncino.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Guide to spicy preserves",
+     "descrizione": "Digital guide to making preserves and chili creams at home.",
+     "descrizione_completa": "Digital guide to making preserves and chili creams at home."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "box-assaggio-piccante",
+   "nome": "Box assaggio piccante",
+   "categoria": "box",
+   "prezzo_centesimi": 2990,
+   "descrizione": "'Nduja, crema di peperoncino, miele e peperoncini ripieni.",
+   "descrizione_completa": "'Nduja, crema di peperoncino, miele e peperoncini ripieni.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Spicy tasting box",
+     "descrizione": "'Nduja, chili cream, honey and stuffed chilies.",
+     "descrizione_completa": "'Nduja, chili cream, honey and stuffed chilies."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "box-festival-calabria",
+   "nome": "Box sapori di Calabria",
+   "categoria": "box",
+   "prezzo_centesimi": 3990,
+   "descrizione": "Selezione di prodotti tipici calabresi in confezione regalo.",
+   "descrizione_completa": "Selezione di prodotti tipici calabresi in confezione regalo.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Flavours of Calabria box",
+     "descrizione": "A selection of typical Calabrian products in a gift pack.",
+     "descrizione_completa": "A selection of typical Calabrian products in a gift pack."
+    }
+   }
+  },
+  {
+   "tipo": "fisico",
+   "id": "box-regalo-natale",
+   "nome": "Box regalo di Natale piccante",
+   "categoria": "box",
+   "prezzo_centesimi": 4990,
+   "descrizione": "Salumi, conserve, liquore e miele in confezione regalo.",
+   "descrizione_completa": "Salumi, conserve, liquore e miele in confezione regalo.",
+   "immagine": "",
+   "icona": "",
+   "visibile": true,
+   "tr": {
+    "en": {
+     "nome": "Spicy Christmas gift box",
+     "descrizione": "Cured meats, preserves, liqueur and honey in a gift pack.",
+     "descrizione_completa": "Cured meats, preserves, liqueur and honey in a gift pack."
+    }
+   }
+  }
+ ]
 }

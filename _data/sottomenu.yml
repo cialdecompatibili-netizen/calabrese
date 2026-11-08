@@ -33,14 +33,22 @@
 # =====================================================================================
 
 Prodotti:
-  - title: "Semi"
+  - title: "Peperoncini"
+    url: /negozio/categoria/peperoncini/
+  - title: "'Nduja e salumi piccanti"
+    url: /negozio/categoria/nduja/
+  - title: "Conserve piccanti"
+    url: /negozio/categoria/conserve/
+  - title: "Creme, sughi e salse"
+    url: /negozio/categoria/creme/
+  - title: "Liquori e miele"
+    url: /negozio/categoria/liquori/
+  - title: "Semi, piante e orto"
     url: /negozio/categoria/semi/
-  - title: "Secchi e conservati"
-    url: /negozio/categoria/secchi/
-  - title: "Freschi"
-    url: /negozio/categoria/freschi/
   - title: "Libri e guide"
     url: /negozio/categoria/libri/
+  - title: "Box regalo"
+    url: /negozio/categoria/box/
   - divider: true
   - title: "Tutto il negozio"
     url: /negozio/

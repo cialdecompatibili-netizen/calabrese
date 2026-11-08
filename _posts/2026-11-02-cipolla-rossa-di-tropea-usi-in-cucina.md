@@ -3,6 +3,7 @@ layout: single
 ref: cipolla-tropea
 title: "Cipolla rossa di Tropea: caratteristiche e usi in cucina"
 date: 2026-11-02
+permalink: /blog/guide/cipolla-rossa-di-tropea-usi-in-cucina/
 excerpt: "Una cipolla dolce con indicazione IGP: come usarla cruda, in agrodolce e in conserva."
 seo_title: "Cipolla rossa di Tropea: caratteristiche e usi in cucina"
 seo_description: "La cipolla rossa di Tropea Calabria IGP: caratteristiche, sapore dolce e idee per usarla in cucina, cruda, cotta o in conserva."

@@ -1,14 +1,22 @@
 # English dropdown menus (empty = none). Each key must be IDENTICAL to a title in navigation.yml of this folder.
 
 Products:
-  - title: "Seeds"
-    url: /en/shop/category/seeds/
-  - title: "Dried and preserved"
-    url: /en/shop/category/dried/
-  - title: "Fresh"
-    url: /en/shop/category/fresh/
+  - title: "Chili peppers"
+    url: /en/shop/category/chili-peppers/
+  - title: "'Nduja and spicy cured meats"
+    url: /en/shop/category/nduja-cured-meats/
+  - title: "Spicy preserves"
+    url: /en/shop/category/spicy-preserves/
+  - title: "Creams, sauces and hot sauces"
+    url: /en/shop/category/creams-sauces/
+  - title: "Liqueurs and honey"
+    url: /en/shop/category/liqueurs-honey/
+  - title: "Seeds, plants and garden"
+    url: /en/shop/category/seeds-plants/
   - title: "Books and guides"
     url: /en/shop/category/books/
+  - title: "Gift boxes"
+    url: /en/shop/category/gift-boxes/
   - divider: true
   - title: "The whole shop"
     url: /en/shop/

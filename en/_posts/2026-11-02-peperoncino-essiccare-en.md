@@ -3,6 +3,7 @@ layout: single
 ref: peperoncino-essiccare
 title: "Calabrian chilli: how to dry and store it"
 date: 2026-11-02
+permalink: /en/blog/guides/peperoncino-essiccare-en/
 excerpt: "Three simple ways to preserve chilli: whole dried, ground and in oil."
 seo_title: "Calabrian chilli: how to dry and store it"
 seo_description: "How to dry and store Calabrian chilli: air drying, hot chilli powder and chilli oil, with practical tips."

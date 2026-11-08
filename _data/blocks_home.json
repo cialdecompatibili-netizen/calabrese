@@ -1,32 +1,32 @@
 [
-  {
-    "id": "hero",
-    "nome": "Hero",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Prodotti tipici della Calabria</p><h1 class=\"gc-h1\">Peperoncino, cipolla di Tropea e sapori calabresi, <em>freschi, secchi e da coltivare.</em></h1><p class=\"gc-lead\">Semi per coltivare il peperoncino e la cipolla rossa, prodotti secchi e conservati, freschi di stagione, libri e guide digitali per usarli in cucina.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/contatti/\">Chiedi disponibilit&#224;</a><a class=\"gc-btn gc-btn-o\" href=\"#catalogo\">Scopri le categorie</a></div></div><div class=\"ent-cycle\"><div><b>Semi</b><span>per coltivare</span></div><div><b>Secchi e freschi</b><span>di stagione</span></div><div><b>Libri e guide</b><span>digitali</span></div></div></div></section></div>"
-  },
-  {
-    "id": "catalogo",
-    "nome": "Catalogo",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"catalogo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Il catalogo</p><h2 class=\"gc-h2\">Cosa trovi qui</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Semi</b><p>Peperoncino, cipolla rossa e altri ortaggi calabresi da coltivare in orto o sul balcone.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/semi/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Secchi e conservati</b><p>Peperoncino essiccato, polvere piccante, fichi secchi e conserve della tradizione.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/secchi/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Freschi</b><p>Prodotti di stagione, in base a raccolto e disponibilit&#224;.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/freschi/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Libri e guide</b><p>Guide digitali su coltivazione, essiccazione e ricette.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/libri/\">Vai alla categoria &#8594;</a></p></div></div></div></section></div>"
-  },
-  {
-    "id": "prodotto",
-    "nome": "Il prodotto",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"prodotto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Il prodotto</p><h2 class=\"gc-h2\">Alcuni sapori della Calabria</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Peperoncino</b><p>Il peperoncino &#232; il simbolo della cucina calabrese: si usa fresco, essiccato, in polvere o sott&#39;olio.</p></div><div class=\"gc-pl\"><b>Cipolla rossa di Tropea</b><p>Ha l&#39;indicazione IGP \"Cipolla Rossa di Tropea Calabria\": &#232; dolce e si mangia volentieri anche cruda.</p></div><div class=\"gc-pl\"><b>&#39;Nduja e salumi</b><p>La &#39;nduja, salume spalmabile e piccante, &#232; tra i prodotti pi&#249; riconoscibili della regione.</p></div></div></div></section></div>"
-  },
-  {
-    "id": "guide",
-    "nome": "Guide",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"guide\"><div class=\"gc-wrap\"><div class=\"gc-2c\"><div><p class=\"gc-eyebrow\">Dal blog</p><h2 class=\"gc-h2\">Guide per usare i prodotti</h2><p class=\"gc-lead\">Come coltivare, essiccare e usare il peperoncino e la cipolla rossa.</p></div><div><ul class=\"gc-list\"><li>Peperoncino calabrese: come essiccarlo e conservarlo</li><li>Cipolla rossa di Tropea: caratteristiche e usi in cucina</li></ul><p style=\"margin-top:1.4rem\"><a class=\"gc-btn gc-btn-k\" href=\"__BASEURL__/blog/\">Leggi le guide</a></p></div></div></div></section></div>"
-  },
-  {
-    "id": "richiesta",
-    "nome": "Richiesta",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"richiesta\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contatti</p><h2 class=\"gc-h2\">Chiedi disponibilit&#224; e prodotti</h2><p class=\"gc-lead\">Dicci cosa cerchi: semi, secchi, freschi o guide. Ti rispondiamo con disponibilit&#224; e condizioni.</p><a class=\"gc-btn\" href=\"__BASEURL__/contatti/\">Contattaci</a></div></section></div>"
-  }
+ {
+  "id": "hero",
+  "nome": "Hero",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Prodotti tipici della Calabria</p><h1 class=\"gc-h1\">Peperoncino, cipolla di Tropea e sapori calabresi, <em>freschi, secchi e da coltivare.</em></h1><p class=\"gc-lead\">Semi per coltivare il peperoncino e la cipolla rossa, prodotti secchi e conservati, freschi di stagione, libri e guide digitali per usarli in cucina.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/contatti/\">Chiedi disponibilit&#224;</a><a class=\"gc-btn gc-btn-o\" href=\"#catalogo\">Scopri le categorie</a></div></div><div class=\"ent-cycle\"><div><b>Semi</b><span>per coltivare</span></div><div><b>Secchi e freschi</b><span>di stagione</span></div><div><b>Libri e guide</b><span>digitali</span></div></div></div></section></div>"
+ },
+ {
+  "id": "catalogo",
+  "nome": "Catalogo",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"catalogo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Il catalogo</p><h2 class=\"gc-h2\">Cosa trovi qui</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Peperoncini</b><p>Peperoncino calabrese fresco, secco, in polvere e in fiocchi.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/peperoncini/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>&#x27;Nduja e salumi piccanti</b><p>&#x27;Nduja, soppressata e salsiccia piccante calabrese.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/nduja/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Conserve piccanti</b><p>Sott&#x27;olio, peperoncini ripieni e cipolla di Tropea.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/conserve/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Creme, sughi e salse</b><p>Creme di peperoncino, sughi e salse piccanti.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/creme/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Liquori e miele</b><p>Liquore al peperoncino, amaro e miele piccante.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/liquori/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Semi, piante e orto</b><p>Semi, piantine e kit per coltivare il peperoncino.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/semi/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Libri e guide</b><p>Guide digitali su coltivazione, cucina e conservazione.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/libri/\">Vai alla categoria &#8594;</a></p></div><div class=\"gc-pl\"><b>Box regalo</b><p>Selezioni pronte da regalare o da assaggiare.</p><p><a class=\"gc-link\" href=\"__BASEURL__/negozio/categoria/box/\">Vai alla categoria &#8594;</a></p></div></div></div></section></div>"
+ },
+ {
+  "id": "prodotto",
+  "nome": "Il prodotto",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"prodotto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Il prodotto</p><h2 class=\"gc-h2\">Alcuni sapori della Calabria</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Peperoncino</b><p>Il peperoncino &#232; il simbolo della cucina calabrese: si usa fresco, essiccato, in polvere o sott&#39;olio.</p></div><div class=\"gc-pl\"><b>Cipolla rossa di Tropea</b><p>Ha l&#39;indicazione IGP \"Cipolla Rossa di Tropea Calabria\": &#232; dolce e si mangia volentieri anche cruda.</p></div><div class=\"gc-pl\"><b>&#39;Nduja e salumi</b><p>La &#39;nduja, salume spalmabile e piccante, &#232; tra i prodotti pi&#249; riconoscibili della regione.</p></div></div></div></section></div>"
+ },
+ {
+  "id": "guide",
+  "nome": "Guide",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"guide\"><div class=\"gc-wrap\"><div class=\"gc-2c\"><div><p class=\"gc-eyebrow\">Dal blog</p><h2 class=\"gc-h2\">Guide per usare i prodotti</h2><p class=\"gc-lead\">Come coltivare, essiccare e usare il peperoncino e la cipolla rossa.</p></div><div><ul class=\"gc-list\"><li>Peperoncino calabrese: come essiccarlo e conservarlo</li><li>Cipolla rossa di Tropea: caratteristiche e usi in cucina</li></ul><p style=\"margin-top:1.4rem\"><a class=\"gc-btn gc-btn-k\" href=\"__BASEURL__/blog/\">Leggi le guide</a></p></div></div></div></section></div>"
+ },
+ {
+  "id": "richiesta",
+  "nome": "Richiesta",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"richiesta\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contatti</p><h2 class=\"gc-h2\">Chiedi disponibilit&#224; e prodotti</h2><p class=\"gc-lead\">Dicci cosa cerchi: semi, secchi, freschi o guide. Ti rispondiamo con disponibilit&#224; e condizioni.</p><a class=\"gc-btn\" href=\"__BASEURL__/contatti/\">Contattaci</a></div></section></div>"
+ }
 ]

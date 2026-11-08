@@ -1,32 +1,32 @@
 [
-  {
-    "id": "hero",
-    "nome": "Hero",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Typical products of Calabria</p><h1 class=\"gc-h1\">Chilli, Tropea red onion and Calabrian flavours, <em>fresh, dried and to grow.</em></h1><p class=\"gc-lead\">Seeds to grow chilli and red onion, dried and preserved products, fresh seasonal produce, digital books and guides to use them in the kitchen.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/en/contact/\">Ask for availability</a><a class=\"gc-btn gc-btn-o\" href=\"#catalogo\">See the categories</a></div></div><div class=\"ent-cycle\"><div><b>Seeds</b><span>to grow</span></div><div><b>Dried and fresh</b><span>in season</span></div><div><b>Books and guides</b><span>digital</span></div></div></div></section></div>"
-  },
-  {
-    "id": "catalogo",
-    "nome": "Catalogo",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"catalogo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">The catalogue</p><h2 class=\"gc-h2\">What you will find here</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Seeds</b><p>Chilli, red onion and other Calabrian vegetables to grow in a garden or on a balcony.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/seeds/\">Go to the category &#8594;</a></p></div><div class=\"gc-pl\"><b>Dried and preserved</b><p>Dried chilli, hot chilli powder, dried figs and traditional preserves.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/dried/\">Go to the category &#8594;</a></p></div><div class=\"gc-pl\"><b>Fresh</b><p>Seasonal produce, depending on harvest and availability.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/fresh/\">Go to the category &#8594;</a></p></div><div class=\"gc-pl\"><b>Books and guides</b><p>Digital guides on growing, drying and recipes.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/books/\">Go to the category &#8594;</a></p></div></div></div></section></div>"
-  },
-  {
-    "id": "prodotto",
-    "nome": "Il prodotto",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"prodotto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">The product</p><h2 class=\"gc-h2\">Some flavours of Calabria</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Chilli</b><p>Chilli is the symbol of Calabrian cooking: it is used fresh, dried, ground or in oil.</p></div><div class=\"gc-pl\"><b>Tropea red onion</b><p>It has the PGI \"Cipolla Rossa di Tropea Calabria\": it is sweet and is enjoyed raw too.</p></div><div class=\"gc-pl\"><b>&#39;Nduja and cured meats</b><p>&#39;Nduja, a spreadable and spicy cured meat, is one of the region&#39;s best-known products.</p></div></div></div></section></div>"
-  },
-  {
-    "id": "guide",
-    "nome": "Guide",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"guide\"><div class=\"gc-wrap\"><div class=\"gc-2c\"><div><p class=\"gc-eyebrow\">From the blog</p><h2 class=\"gc-h2\">Guides to use the products</h2><p class=\"gc-lead\">How to grow, dry and use chilli and red onion.</p></div><div><ul class=\"gc-list\"><li>Calabrian chilli: how to dry and store it</li><li>Tropea red onion: features and uses in the kitchen</li></ul><p style=\"margin-top:1.4rem\"><a class=\"gc-btn gc-btn-k\" href=\"__BASEURL__/en/blog/\">Read the guides</a></p></div></div></div></section></div>"
-  },
-  {
-    "id": "richiesta",
-    "nome": "Richiesta",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"richiesta\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contact</p><h2 class=\"gc-h2\">Ask for availability and products</h2><p class=\"gc-lead\">Tell us what you are looking for: seeds, dried goods, fresh produce or guides. We will reply with availability and conditions.</p><a class=\"gc-btn\" href=\"__BASEURL__/en/contact/\">Contact us</a></div></section></div>"
-  }
+ {
+  "id": "hero",
+  "nome": "Hero",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Typical products of Calabria</p><h1 class=\"gc-h1\">Chilli, Tropea red onion and Calabrian flavours, <em>fresh, dried and to grow.</em></h1><p class=\"gc-lead\">Seeds to grow chilli and red onion, dried and preserved products, fresh seasonal produce, digital books and guides to use them in the kitchen.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/en/contact/\">Ask for availability</a><a class=\"gc-btn gc-btn-o\" href=\"#catalogo\">See the categories</a></div></div><div class=\"ent-cycle\"><div><b>Seeds</b><span>to grow</span></div><div><b>Dried and fresh</b><span>in season</span></div><div><b>Books and guides</b><span>digital</span></div></div></div></section></div>"
+ },
+ {
+  "id": "catalogo",
+  "nome": "Catalogo",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"catalogo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">The catalogue</p><h2 class=\"gc-h2\">What you will find here</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Chili peppers</b><p>Calabrian chili fresh, dried, ground and flaked.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/chili-peppers/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>&#x27;Nduja and spicy cured meats</b><p>Calabrian &#x27;nduja, soppressata and spicy sausage.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/nduja-cured-meats/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>Spicy preserves</b><p>Preserves in oil, stuffed chilies and Tropea onion.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/spicy-preserves/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>Creams, sauces and hot sauces</b><p>Chili creams, sauces and hot sauces.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/creams-sauces/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>Liqueurs and honey</b><p>Chili liqueur, bitters and hot honey.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/liqueurs-honey/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>Seeds, plants and garden</b><p>Seeds, seedlings and kits to grow chili peppers.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/seeds-plants/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>Books and guides</b><p>Digital guides on growing, cooking and preserving.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/books/\">Go to category &#8594;</a></p></div><div class=\"gc-pl\"><b>Gift boxes</b><p>Ready-made selections to gift or to taste.</p><p><a class=\"gc-link\" href=\"__BASEURL__/en/shop/category/gift-boxes/\">Go to category &#8594;</a></p></div></div></div></section></div>"
+ },
+ {
+  "id": "prodotto",
+  "nome": "Il prodotto",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"prodotto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">The product</p><h2 class=\"gc-h2\">Some flavours of Calabria</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><b>Chilli</b><p>Chilli is the symbol of Calabrian cooking: it is used fresh, dried, ground or in oil.</p></div><div class=\"gc-pl\"><b>Tropea red onion</b><p>It has the PGI \"Cipolla Rossa di Tropea Calabria\": it is sweet and is enjoyed raw too.</p></div><div class=\"gc-pl\"><b>&#39;Nduja and cured meats</b><p>&#39;Nduja, a spreadable and spicy cured meat, is one of the region&#39;s best-known products.</p></div></div></div></section></div>"
+ },
+ {
+  "id": "guide",
+  "nome": "Guide",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"guide\"><div class=\"gc-wrap\"><div class=\"gc-2c\"><div><p class=\"gc-eyebrow\">From the blog</p><h2 class=\"gc-h2\">Guides to use the products</h2><p class=\"gc-lead\">How to grow, dry and use chilli and red onion.</p></div><div><ul class=\"gc-list\"><li>Calabrian chilli: how to dry and store it</li><li>Tropea red onion: features and uses in the kitchen</li></ul><p style=\"margin-top:1.4rem\"><a class=\"gc-btn gc-btn-k\" href=\"__BASEURL__/en/blog/\">Read the guides</a></p></div></div></div></section></div>"
+ },
+ {
+  "id": "richiesta",
+  "nome": "Richiesta",
+  "enabled": true,
+  "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"richiesta\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contact</p><h2 class=\"gc-h2\">Ask for availability and products</h2><p class=\"gc-lead\">Tell us what you are looking for: seeds, dried goods, fresh produce or guides. We will reply with availability and conditions.</p><a class=\"gc-btn\" href=\"__BASEURL__/en/contact/\">Contact us</a></div></section></div>"
+ }
 ]
